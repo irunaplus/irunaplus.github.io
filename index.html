@@ -260,6 +260,30 @@
     margin: 28px 0;
   }
 
+  .about-us {
+    max-width: 760px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .about-us h3 {
+    color: var(--gold-light);
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .about-us p {
+    color: var(--text-dim);
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  .about-us a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
   .patch-items {
     list-style: none;
     display: flex;
@@ -395,6 +419,22 @@
             <ul class="upcoming-list">${upcomingHTML}</ul>
           </div>
         </div>
+
+        <hr class="changelog-divider">
+        <section class="about-us" aria-labelledby="about-us-title">
+          <h3 id="about-us-title">เกี่ยวกับเรา</h3>
+          <p>
+            อิลูน่าพลัสเป็นเว็บไซต์ข้อมูลภาษาไทยที่แฟนเกมช่วยกันจัดทำและดูแล
+            เพื่อแบ่งปันข้อมูลและเครื่องมือสำหรับผู้เล่น <em>Iruna Online</em>
+            ซึ่งพัฒนาโดย <a href="https://asobimo.com/" target="_blank" rel="noopener noreferrer">ASOBIMO, Inc.</a>
+            เว็บไซต์นี้เป็นเว็บที่จัดทำโดยผู้เล่น ไม่เป็นทางการและไม่มีส่วนเกี่ยวข้องกับ ASOBIMO
+          </p>
+          <p style="margin-top:8px">
+            ข้อมูลอาจมีข้อผิดพลาดหรือล้าสมัยได้ หากพบข้อมูลไม่ถูกต้องหรือมีคำแนะนำ
+            สามารถ <a href="contribute.html">ช่วยแก้ไขหรือเพิ่มเติมข้อมูล</a>
+            หรือแจ้งทีมงานผ่าน <a href="https://discord.gg/fxWguQaZ8" target="_blank" rel="noopener noreferrer">Discord</a> ได้เลย
+          </p>
+        </section>
 
         <hr class="changelog-divider">
         <p style="font-size: 12px; color: var(--text-dim); text-align: center;">
